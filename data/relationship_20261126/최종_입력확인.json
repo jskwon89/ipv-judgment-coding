@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "scope": "관계 변수 입력·파생·연결 및 기존 분석 입력 보존",
+  "original_records_unchanged": 1879,
+  "unique_ids": true,
+  "missing_cells_with_issue": 240,
+  "coder_rules_identical": true,
+  "existing_model_inputs_unchanged": true,
+  "source_all_variables_reaudit": false
+}
