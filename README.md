@@ -1,3 +1,5 @@
+2026-11-28 추가 원문 탐색 최신판: [103셀 자료탐색 상태·통합본·전체 쟁점](data/relationship_20261128_source_search/README.md).
+
 2026-11-28 맥락·구조 정정 최신판: [104셀 처리·별도 추정값·현재 통합본](data/relationship_20261128_context/README.md).
 
 2026-11-28 최신 관계 정정: [234셀 기준 적용·ADD192 연결 정정·통합본](data/relationship_20261128/README.md).

@@ -1,0 +1,232 @@
+﻿event_id,relation_id,field,보류유형,맥락추정값,부분확인상태,추가원문탐색상태
+C071:A-B:R10E004,C071:A-B,relationship_active_event,이미 승인한 종료과정·대입추정 분리,,,
+C136:A-B:R10E004,C136:A-B,relationship_active_event,거절·별거·조치의 의미 불명,1,,
+C231:A-B:R10E001,C231:A-B,relationship_active_event,거절·별거·조치의 의미 불명,0,,
+ADD014:A-B:R10E001,ADD014:A-B,relationship_active_event,거절·별거·조치의 의미 불명,0,,
+ADD029:A-B:R10E001,ADD029:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD200:A-B:R10E001,ADD200:A-B,relationship_active_event,이미 승인한 종료과정·대입추정 분리,,,
+ADD261:A-B:R10E001,ADD261:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD323:A-B:R10E002,ADD323:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD022:A-E:R10E004,ADD022:A-E,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD022:A-E:R10E005,ADD022:A-E,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD022:A-E:R10E006,ADD022:A-E,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD022:A-E:R10E007,ADD022:A-E,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD022:A-E:R10E008,ADD022:A-E,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD072:A-D:R10E001,ADD072:A-D,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD040:A-B:R10E001,ADD040:A-B,relationship_active_event,거절·별거·조치의 의미 불명,0,,
+ADD040:A-B:R10E002,ADD040:A-B,relationship_active_event,거절·별거·조치의 의미 불명,0,,
+ADD040:A-B:R10E003,ADD040:A-B,relationship_active_event,거절·별거·조치의 의미 불명,0,,
+ADD040:A-B:R10E004,ADD040:A-B,relationship_active_event,거절·별거·조치의 의미 불명,0,,
+ADD040:A-B:R10E005,ADD040:A-B,relationship_active_event,거절·별거·조치의 의미 불명,0,,
+ADD040:A-B:R10E006,ADD040:A-B,relationship_active_event,거절·별거·조치의 의미 불명,0,,
+ADD175:A-D:R10E001,ADD175:A-D,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+C059:A-C:R10E001,C059:A-C,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,구조분리_상태미상,선행자료연결미확인
+C194:A-B:R10E001,C194:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+C194:A-B:R10E002,C194:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+C194:A-B:R10E003,C194:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD190:A-F:R10E001,ADD190:A-F,relationship_active_event,이미 승인한 종료과정·대입추정 분리,,,
+ADD068:A-B:R10E003,ADD068:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD292:A-B:R10E001,ADD292:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+C036:A-B:R10E001,C036:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,선행자료연결미확인
+C036:A-B:R10E002,C036:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,선행자료연결미확인
+C214:A-B:R10E002,C214:A-B,relationship_active_event,거절·별거·조치의 의미 불명,0,,
+C214:A-B:R10E003,C214:A-B,relationship_active_event,거절·별거·조치의 의미 불명,0,,
+C103:A-B:R10E001,C103:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+C103:A-B:R10E002,C103:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+C103:A-B:R10E003,C103:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+C103:A-B:R10E004,C103:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+C026:C-E:R10E001,C026:C-E,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+C026:C-E:R10E002,C026:C-E,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+C026:C-E:R10E003,C026:C-E,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+C026:C-E:R10E004,C026:C-E,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+C026:C-E:R10E005,C026:C-E,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD376:A-B:R10E003,ADD376:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD198:A-B:R10E001,ADD198:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD198:A-B:R10E002,ADD198:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD198:A-B:R10E003,ADD198:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD198:A-B:R10E004,ADD198:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD342:A-B:R10E001,ADD342:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,선행자료연결미확인
+ADD349:A-C:R10E001,ADD349:A-C,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,선행자료연결미확인
+ADD026:A-B:R10E001,ADD026:A-B,relationship_active_event,제공되지 않은 원심 필요,,,원심미발견
+ADD213:A-B:R10E001,ADD213:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+ADD213:A-B:R10E002,ADD213:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+ADD213:A-B:R10E003,ADD213:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+ADD234:A-B:R10E003,ADD234:A-B,relationship_active_event,이미 승인한 종료과정·대입추정 분리,,,
+ADD270:A-D:R10E001,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E002,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E003,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E004,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E005,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E006,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E007,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E008,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E009,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E010,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E011,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E012,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E013,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E014,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E015,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E016,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E017,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD270:A-D:R10E018,ADD270:A-D,relationship_active_event,이미 개별 승인한 미상,,,
+ADD338:A-B:R10E001,ADD338:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD131:A-B:R10E001,ADD131:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+C222:A-B:R10E002,C222:A-B,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,부분확인_잔여미상,
+C110:A-B:R10E002,C110:A-B,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,부분확인_잔여미상,
+C156:A-B:R10E001,C156:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+C201:A-B:R10E007,C201:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD375:A-B:R10E001,ADD375:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD375:A-B:R10E002,ADD375:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD375:A-B:R10E003,ADD375:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD375:A-B:R10E004,ADD375:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD375:A-B:R10E005,ADD375:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD375:A-B:R10E006,ADD375:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD223:A-B:R10E002,ADD223:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,누락별지미확보
+ADD223:A-B:R10E003,ADD223:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,누락별지미확보
+ADD223:A-B:R10E004,ADD223:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,누락별지미확보
+ADD256:A-B:R10E001,ADD256:A-B,relationship_type_event,과거 사건의 관계 유형 미기재,,,추가근거미발견
+ADD256:A-B:R10E001,ADD256:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD253:A-B:R10E001,ADD253:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD253:A-B:R10E002,ADD253:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD253:A-B:R10E003,ADD253:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD253:A-B:R10E004,ADD253:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD253:A-B:R10E005,ADD253:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD313:A-B:R10E003,ADD313:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD362:A-E:R10E001,ADD362:A-E,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD372:A-C:R10E001,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD372:A-C:R10E002,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD372:A-C:R10E003,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD372:A-C:R10E004,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD372:A-C:R10E005,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD372:A-C:R10E006,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD372:A-C:R10E007,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD372:A-C:R10E008,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD016:A-B:R10E006,ADD016:A-B,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,부분확인_잔여미상,
+ADD016:A-B:R10E007,ADD016:A-B,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,부분확인_잔여미상,
+ADD016:A-B:R10E008,ADD016:A-B,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,부분확인_잔여미상,
+ADD115:A-B:R10E001,ADD115:A-B,relationship_active_event,거절·별거·조치의 의미 불명,1,,
+ADD115:A-B:R10E004,ADD115:A-B,relationship_active_event,거절·별거·조치의 의미 불명,0,,
+ADD115:A-B:R10E005,ADD115:A-B,relationship_active_event,거절·별거·조치의 의미 불명,0,,
+ADD199:A-피해자(기호미기재):R10E001,ADD199:A-피해자(기호미기재),relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,부분확인_잔여미상,
+ADD329:A-D:R10E001,ADD329:A-D,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD352:A-B:R10E001,ADD352:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD352:A-B:R10E002,ADD352:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD352:A-B:R10E003,ADD352:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD352:A-B:R10E004,ADD352:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD353:A-B:R10E001,ADD353:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD364:A-B:R10E001,ADD364:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD364:A-B:R10E003,ADD364:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD364:A-B:R10E004,ADD364:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD364:A-B:R10E005,ADD364:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,추가근거미발견
+ADD298:A-B:R10E002,ADD298:A-B,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,부분확인_잔여미상,
+ADD001:A-VICTIM_SPOUSE:R10E001,ADD001:A-VICTIM_SPOUSE,relationship_active_event,제공되지 않은 원심 필요,,,원심미발견
+ADD001:A-VICTIM_SPOUSE:R10E002,ADD001:A-VICTIM_SPOUSE,relationship_active_event,제공되지 않은 원심 필요,,,원심미발견
+ADD001:A-VICTIM_SPOUSE:R10E003,ADD001:A-VICTIM_SPOUSE,relationship_active_event,제공되지 않은 원심 필요,,,원심미발견
+ADD001:A-VICTIM_SPOUSE:R10E004,ADD001:A-VICTIM_SPOUSE,relationship_active_event,제공되지 않은 원심 필요,,,원심미발견
+ADD001:A-VICTIM_SPOUSE:R10E005,ADD001:A-VICTIM_SPOUSE,relationship_active_event,제공되지 않은 원심 필요,,,원심미발견
+ADD373:A-B:R10E001,ADD373:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD370:A-C:R10E004,ADD370:A-C,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,부분확인_잔여미상,
+C080:A-E:R10E003,C080:A-E,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C080:A-E:R10E004,C080:A-E,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C080:A-E:R10E005,C080:A-E,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C080:A-E:R10E006,C080:A-E,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C080:A-E:R10E007,C080:A-E,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C080:A-E:R10E008,C080:A-E,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C080:A-E:R10E009,C080:A-E,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C034:A-B:R10E002,C034:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C034:A-B:R10E003,C034:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C034:A-B:R10E004,C034:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C034:A-B:R10E005,C034:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C034:A-B:R10E006,C034:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C034:A-B:R10E007,C034:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C018:A-B:R10E007,C018:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,선행자료연결미확인
+C017:A-B:R10E001,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E002,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E003,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E004,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E005,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E006,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E007,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E008,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E009,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E010,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E011,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E012,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E013,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E014,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E015,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E016,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E017,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E018,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E019,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E020,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E021,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E022,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E023,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E024,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E025,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E026,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E027,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E028,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E029,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E030,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E031,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E032,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E033,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E034,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E035,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E036,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E037,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E038,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E039,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E040,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E041,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E042,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E043,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E044,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E045,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E046,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E047,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E048,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E049,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E050,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E051,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C017:A-B:R10E052,C017:A-B,relationship_active_event,이미 개별 승인한 미상,,,
+C227:A-B:R10E014,C227:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+C158:A-B:R10E001,C158:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,,추가근거미발견
+C158:A-B:R10E002,C158:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C158:A-B:R10E003,C158:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C158:A-B:R10E004,C158:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C240:A-B:R10E020,C240:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+C179:A-B:R10E001,C179:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,,선행자료연결미확인
+C179:A-B:R10E002,C179:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C179:A-B:R10E003,C179:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C179:A-B:R10E004,C179:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C179:A-B:R10E005,C179:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C179:A-B:R10E006,C179:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C019:A-B:R10E001,C019:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,,추가근거미발견
+C019:A-B:R10E002,C019:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,,추가근거미발견
+C019:A-B:R10E003,C019:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,,추가근거미발견
+C019:A-B:R10E004,C019:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+C019:A-B:R10E005,C019:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,
+ADD055:A-B:R10E001,ADD055:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD238:A-B:R10E001,ADD238:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD238:A-B:R10E002,ADD238:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD238:A-B:R10E003,ADD238:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD238:A-B:R10E004,ADD238:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD238:A-B:R10E005,ADD238:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD238:A-B:R10E006,ADD238:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD238:A-B:R10E007,ADD238:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD238:A-B:R10E008,ADD238:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD010:A-B:R10E001,ADD010:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD188:A-B:R10E001,ADD188:A-B,relationship_active_event,날짜·종료시점 누락으로 선후 연결 불가,,,추가근거미발견
+ADD332:A-B:R10E001,ADD332:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,,추가근거미발견
+ADD192:A-H:R10E008,ADD192:A-H,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,구조분리_상태미상,추가근거미발견
+ADD192:A-H:R10E012,ADD192:A-H,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,구조분리_상태미상,추가근거미발견
+ADD221:A-H:R10E001,ADD221:A-H,relationship_type_event,이미 개별 승인한 미상,,,
+ADD221:A-H:R10E002,ADD221:A-H,relationship_type_event,이미 개별 승인한 미상,,,
+ADD221:A-H:R10E003,ADD221:A-H,relationship_type_event,이미 개별 승인한 미상,,,
+ADD221:A-H:R10E004,ADD221:A-H,relationship_type_event,이미 개별 승인한 미상,,,
+ADD221:A-H:R10E005,ADD221:A-H,relationship_type_event,이미 개별 승인한 미상,,,
+C219:A-OOO:R10E006,C219:A-OOO,relationship_active_event,이미 개별 승인한 미상,,,

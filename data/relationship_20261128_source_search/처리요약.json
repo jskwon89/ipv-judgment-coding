@@ -1,0 +1,15 @@
+{
+  "review_scope_cells": 103,
+  "prior_approved_untouched": 80,
+  "new_confirmed_cells": 0,
+  "confirmed_unknown_cells": 231,
+  "remaining_without_context_or_partial": 183,
+  "new_related_originals_found": 0,
+  "source_search_status_counts": {
+    "추가근거미발견": 87,
+    "선행자료연결미확인": 7,
+    "원심미발견": 6,
+    "누락별지미확보": 3
+  },
+  "unique_pdf_text_searched": 1719
+}
