@@ -1,0 +1,7 @@
+﻿변수명,허용값,설명
+relationship_end_process_event,1 또는 공란,종료 시도 과정 확인; 다른 행 공란은0 아님
+relationship_active_imputed_event,1 유지 또는0 종료 또는 공란,대입 날짜로 추정한 민감도 분석용 값
+relationship_end_date_imputed,YYYY-MM-DD,종료월15일 대입일
+relationship_imputation_basis,서술,대입 근거와 한계
+relationship_analysis_relation_id,관계ID,원식별자를 보존한 분석용 정정 연결
+relationship_link_correction,서술,연결 정정 근거

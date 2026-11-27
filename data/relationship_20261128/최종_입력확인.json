@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "records": 1881,
+  "relations": 783,
+  "reviewed_cells": 234,
+  "held_cells": 234,
+  "unchanged_previous_records": 1878,
+  "ADD192_B_records": 3,
+  "ADD192_B_actions": 8,
+  "ADD192_H_records": 12,
+  "checks": "식별자·기존값 보존·대상 연결·중복·주분석 제외·보류 셀 키 최종 확인"
+}

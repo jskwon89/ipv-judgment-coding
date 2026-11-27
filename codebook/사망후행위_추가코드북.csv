@@ -1,0 +1,3 @@
+﻿변수명,허용값,판정기준
+post_victim_death_event,1 또는 공란,피해자 사망 후 행위 확인1; 공란은 이번 변수 미판정
+relationship_state_applicability,not_applicable_post_death 또는 applicable_or_unknown,사망 후 관계 상태 비해당과 그 외를 구별; active/ended 공란을 보류와 구분
