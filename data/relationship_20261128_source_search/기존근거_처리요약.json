@@ -1,0 +1,17 @@
+{
+  "review_scope_cells": 183,
+  "prior_approved_retained": 80,
+  "external_sources_waiting": 16,
+  "lbox_priority_cells": 9,
+  "other_record_priority_cells": 7,
+  "existing_source_cells_adjudicated": 87,
+  "new_context_estimates": 2,
+  "substantive_unknown_after_existing_review": 85,
+  "new_confirmations": 0,
+  "confirmed_unknown": 231,
+  "context_estimate_cells": 42,
+  "partial_known_cells": 8,
+  "remaining_without_context_or_partial": 181,
+  "events": 1881,
+  "relations": 783
+}
