@@ -1,0 +1,105 @@
+﻿event_id,relation_id,field,보류유형,확인값_정정후,맥락추정값,처리
+C136:A-B:R10E004,C136:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,1,맥락추정별도기록
+C231:A-B:R10E001,C231:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,0,맥락추정별도기록
+ADD014:A-B:R10E001,ADD014:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,0,맥락추정별도기록
+ADD029:A-B:R10E001,ADD029:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD022:A-E:R10E004,ADD022:A-E,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD022:A-E:R10E005,ADD022:A-E,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD022:A-E:R10E006,ADD022:A-E,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD022:A-E:R10E007,ADD022:A-E,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD022:A-E:R10E008,ADD022:A-E,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD040:A-B:R10E001,ADD040:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,0,맥락추정별도기록
+ADD040:A-B:R10E002,ADD040:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,0,맥락추정별도기록
+ADD040:A-B:R10E003,ADD040:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,0,맥락추정별도기록
+ADD040:A-B:R10E004,ADD040:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,0,맥락추정별도기록
+ADD040:A-B:R10E005,ADD040:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,0,맥락추정별도기록
+ADD040:A-B:R10E006,ADD040:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,0,맥락추정별도기록
+C059:A-C:R10E001,C059:A-C,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,,구조분리_상태미상
+ADD068:A-B:R10E003,ADD068:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD292:A-B:R10E001,ADD292:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+C214:A-B:R10E002,C214:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,0,맥락추정별도기록
+C214:A-B:R10E003,C214:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,0,맥락추정별도기록
+C103:A-B:R10E001,C103:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+C103:A-B:R10E002,C103:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+C103:A-B:R10E003,C103:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+C103:A-B:R10E004,C103:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD198:A-B:R10E001,ADD198:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD198:A-B:R10E002,ADD198:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD198:A-B:R10E003,ADD198:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD198:A-B:R10E004,ADD198:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD213:A-B:R10E001,ADD213:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+ADD213:A-B:R10E002,ADD213:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+ADD213:A-B:R10E003,ADD213:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C222:A-B:R10E002,C222:A-B,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,,부분확인_잔여미상
+C110:A-B:R10E002,C110:A-B,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,,부분확인_잔여미상
+ADD375:A-B:R10E001,ADD375:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD375:A-B:R10E002,ADD375:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD375:A-B:R10E003,ADD375:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD375:A-B:R10E004,ADD375:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD375:A-B:R10E005,ADD375:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD375:A-B:R10E006,ADD375:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD253:A-B:R10E001,ADD253:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD253:A-B:R10E002,ADD253:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD253:A-B:R10E003,ADD253:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD253:A-B:R10E004,ADD253:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD253:A-B:R10E005,ADD253:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD313:A-B:R10E003,ADD313:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD372:A-C:R10E001,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD372:A-C:R10E002,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD372:A-C:R10E003,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD372:A-C:R10E004,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD372:A-C:R10E005,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD372:A-C:R10E006,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD372:A-C:R10E007,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD372:A-C:R10E008,ADD372:A-C,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD016:A-B:R10E006,ADD016:A-B,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,,부분확인_잔여미상
+ADD016:A-B:R10E007,ADD016:A-B,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,,부분확인_잔여미상
+ADD016:A-B:R10E008,ADD016:A-B,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,,부분확인_잔여미상
+ADD115:A-B:R10E001,ADD115:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,1,맥락추정별도기록
+ADD115:A-B:R10E004,ADD115:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,0,맥락추정별도기록
+ADD115:A-B:R10E005,ADD115:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,0,맥락추정별도기록
+ADD199:A-피해자(기호미기재):R10E001,ADD199:A-피해자(기호미기재),relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,,부분확인_잔여미상
+ADD352:A-B:R10E001,ADD352:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD352:A-B:R10E002,ADD352:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD352:A-B:R10E003,ADD352:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD352:A-B:R10E004,ADD352:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD364:A-B:R10E001,ADD364:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD364:A-B:R10E003,ADD364:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD364:A-B:R10E004,ADD364:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD364:A-B:R10E005,ADD364:A-B,relationship_active_event,거절·별거·조치의 의미 불명,,,근거보류
+ADD298:A-B:R10E002,ADD298:A-B,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,,부분확인_잔여미상
+ADD370:A-C:R10E004,ADD370:A-C,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,,부분확인_잔여미상
+C080:A-E:R10E003,C080:A-E,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C080:A-E:R10E004,C080:A-E,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C080:A-E:R10E005,C080:A-E,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C080:A-E:R10E006,C080:A-E,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C080:A-E:R10E007,C080:A-E,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C080:A-E:R10E008,C080:A-E,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C080:A-E:R10E009,C080:A-E,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C034:A-B:R10E002,C034:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C034:A-B:R10E003,C034:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C034:A-B:R10E004,C034:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C034:A-B:R10E005,C034:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C034:A-B:R10E006,C034:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C034:A-B:R10E007,C034:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C158:A-B:R10E001,C158:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,,근거보류
+C158:A-B:R10E002,C158:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C158:A-B:R10E003,C158:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C158:A-B:R10E004,C158:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C179:A-B:R10E001,C179:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,,근거보류
+C179:A-B:R10E002,C179:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C179:A-B:R10E003,C179:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C179:A-B:R10E004,C179:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C179:A-B:R10E005,C179:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C179:A-B:R10E006,C179:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C019:A-B:R10E001,C019:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,,근거보류
+C019:A-B:R10E002,C019:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,,근거보류
+C019:A-B:R10E003,C019:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,,근거보류
+C019:A-B:R10E004,C019:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C019:A-B:R10E005,C019:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,0,맥락추정별도기록
+C043:A-G:R10E004,C043:A-G,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,확인값확정
+C043:A-G:R10E005,C043:A-G,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,확인값확정
+C043:A-G:R10E006,C043:A-G,relationship_active_event,종료 전후 맥락의 경계·충돌,0,,확인값확정
+ADD332:A-B:R10E001,ADD332:A-B,relationship_active_event,종료 전후 맥락의 경계·충돌,,,근거보류
+ADD192:A-H:R10E008,ADD192:A-H,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,,구조분리_상태미상
+ADD192:A-H:R10E012,ADD192:A-H,relationship_active_event,기간·복수행위 기록의 단일 상태 문제,,,구조분리_상태미상

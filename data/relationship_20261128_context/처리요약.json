@@ -1,0 +1,13 @@
+{
+  "target_cells": 104,
+  "structure_cells": 11,
+  "context_cells": 93,
+  "confirmed_resolved": 3,
+  "context_estimated": 40,
+  "partial_parent_records": 8,
+  "component_records": 28,
+  "remaining_confirmed_unknown": 231,
+  "events": 1881,
+  "relations": 783,
+  "counts_changed": false
+}

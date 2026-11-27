@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "reviewed_cells": 104,
+  "confirmed_changes": 3,
+  "separate_context_estimates": 40,
+  "structure_parents": 11,
+  "component_rows": 28,
+  "partial_known_parents": 8,
+  "remaining_confirmed_unknown": 231,
+  "action_counts_and_ordinals_preserved": true,
+  "no_duplicate_component_addition": true
+}

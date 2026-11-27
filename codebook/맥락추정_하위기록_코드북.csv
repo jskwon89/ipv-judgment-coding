@@ -1,0 +1,16 @@
+﻿변수명,값,코딩기준
+relationship_active_context_estimate,1 유지 추정;0 종료후 추정;공란 미상/미평가,"확인값과 별도, 맥락상 추론을 적용한 민감도 분석용"
+relationship_context_review_status,확인값확정/맥락추정별도기록/근거보류/부분확인_잔여미상/구조분리_상태미상/공란,이번 대상 처리 상태; 공란은 이번 범위 밖
+relationship_context_estimate_basis,문자열,판정 근거; 로컬에만 공개
+relationship_context_estimate_limit,문자열,남는 불확실성과 가정; 로컬에만 공개
+relationship_context_review_pages,쪽수,실제 사용한 재열람 및 저장 근거 범위
+relationship_confirmation_basis,문자열,확인값 정정 근거; 로컬에만 공개
+relationship_partial_state_status,부분확인_잔여미상/구조분리_상태미상/공란,하위기록과 함께 읽으며 단일 상태를 임의 생성하지 않음
+relationship_component_ids,세미콜론 구분 ID,상세표 연결
+component_role,기존행동참조/가해행동/가해기간/피해지급결과/재산결과/기록된촬영/과거력에 대응하는 영문범주,가해횟수와 피해결과를 구분
+relationship_active_confirmed,1 유지;0 종료후;공란 미상,하위기록의 확인 상태
+action_count,수치 또는 공란,component_role에 따라 행동·결제·송금·촬영의 수량. 모든 행을 가해횟수로 합산 금지
+linked_existing_event_id,사건 ID 또는 공란,이미 통합본에 있는 사건 참조
+additive_to_parent,0,모든 하위행은 부모 합계에 추가하지 않음
+주분석추가행,0,하위행은 독립 주분석 행이나 추가 차수가 아님
+relationship_context_estimated_records,0이상 정수 또는 공란,이번 대상 관계의 추정기록 수. 범위 밖 공란은0이 아님
