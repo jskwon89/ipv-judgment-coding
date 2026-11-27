@@ -1,0 +1,17 @@
+﻿event_id,relation_id,field,문서ID,공개웹검색상태,LBOX상태,신규확정
+C059:A-C:R10E001,C059:A-C,relationship_active_event,C059,검색결과에서 동일 관계 추가 원문 미확보,사용자 요청으로 이번 탐색 제외,0
+C036:A-B:R10E001,C036:A-B,relationship_active_event,C036,검색결과에서 동일 관계 추가 원문 미확보,사용자 요청으로 이번 탐색 제외,0
+C036:A-B:R10E002,C036:A-B,relationship_active_event,C036,검색결과에서 동일 관계 추가 원문 미확보,사용자 요청으로 이번 탐색 제외,0
+ADD342:A-B:R10E001,ADD342:A-B,relationship_active_event,ADD342,검색결과에서 동일 관계 추가 원문 미확보,사용자 요청으로 이번 탐색 제외,0
+ADD349:A-C:R10E001,ADD349:A-C,relationship_active_event,ADD349,검색결과에서 동일 관계 추가 원문 미확보,사용자 요청으로 이번 탐색 제외,0
+ADD026:A-B:R10E001,ADD026:A-B,relationship_active_event,ADD026,원심 미확보; 대체 서비스 후보 URL 열람 실패,사용자 요청으로 이번 탐색 제외,0
+ADD223:A-B:R10E002,ADD223:A-B,relationship_active_event,ADD223,타 서비스 검색 발췌 확인; 원문 열람 실패로 별지 확보 불가,사용자 요청으로 이번 탐색 제외,0
+ADD223:A-B:R10E003,ADD223:A-B,relationship_active_event,ADD223,타 서비스 검색 발췌 확인; 원문 열람 실패로 별지 확보 불가,사용자 요청으로 이번 탐색 제외,0
+ADD223:A-B:R10E004,ADD223:A-B,relationship_active_event,ADD223,타 서비스 검색 발췌 확인; 원문 열람 실패로 별지 확보 불가,사용자 요청으로 이번 탐색 제외,0
+ADD001:A-VICTIM_SPOUSE:R10E001,ADD001:A-VICTIM_SPOUSE,relationship_active_event,ADD001,원심 미확보; 대체 서비스 후보 URL 열람 실패,사용자 요청으로 이번 탐색 제외,0
+ADD001:A-VICTIM_SPOUSE:R10E002,ADD001:A-VICTIM_SPOUSE,relationship_active_event,ADD001,원심 미확보; 대체 서비스 후보 URL 열람 실패,사용자 요청으로 이번 탐색 제외,0
+ADD001:A-VICTIM_SPOUSE:R10E003,ADD001:A-VICTIM_SPOUSE,relationship_active_event,ADD001,원심 미확보; 대체 서비스 후보 URL 열람 실패,사용자 요청으로 이번 탐색 제외,0
+ADD001:A-VICTIM_SPOUSE:R10E004,ADD001:A-VICTIM_SPOUSE,relationship_active_event,ADD001,원심 미확보; 대체 서비스 후보 URL 열람 실패,사용자 요청으로 이번 탐색 제외,0
+ADD001:A-VICTIM_SPOUSE:R10E005,ADD001:A-VICTIM_SPOUSE,relationship_active_event,ADD001,원심 미확보; 대체 서비스 후보 URL 열람 실패,사용자 요청으로 이번 탐색 제외,0
+C018:A-B:R10E007,C018:A-B,relationship_active_event,C018,검색결과에서 동일 관계 추가 원문 미확보,사용자 요청으로 이번 탐색 제외,0
+C179:A-B:R10E001,C179:A-B,relationship_active_event,C179,검색결과에서 동일 관계 추가 원문 미확보,사용자 요청으로 이번 탐색 제외,0
