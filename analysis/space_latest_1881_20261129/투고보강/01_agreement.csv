@@ -1,0 +1,15 @@
+﻿level,domain,n,known_pairs,n00,n01,n10,n11,n09,n90,n19,n91,n99,agreement_3state,agreement_binary,positive_agreement
+dyad,safety_mobility,2,2,1,0,0,1,0,0,0,0,0,1.0,1.0,1.0
+dyad,relationship_contact,2,1,1,0,0,0,1,0,0,0,0,0.5,1.0,
+dyad,economic,2,2,2,0,0,0,0,0,0,0,0,1.0,1.0,
+dyad,work_study,2,2,2,0,0,0,0,0,0,0,0,1.0,1.0,
+dyad,care_parenting,2,2,2,0,0,0,0,0,0,0,0,1.0,1.0,
+dyad,online,2,2,1,0,0,1,0,0,0,0,0,1.0,1.0,1.0
+dyad,sexual_autonomy,2,2,1,0,0,1,0,0,0,0,0,1.0,1.0,1.0
+event,safety_mobility,4,4,3,0,0,1,0,0,0,0,0,1.0,1.0,1.0
+event,relationship_contact,4,3,3,0,0,0,1,0,0,0,0,0.75,1.0,
+event,economic,4,4,4,0,0,0,0,0,0,0,0,1.0,1.0,
+event,work_study,4,4,4,0,0,0,0,0,0,0,0,1.0,1.0,
+event,care_parenting,4,4,4,0,0,0,0,0,0,0,0,1.0,1.0,
+event,online,4,4,3,0,0,1,0,0,0,0,0,1.0,1.0,1.0
+event,sexual_autonomy,4,4,3,0,0,1,0,0,0,0,0,1.0,1.0,1.0

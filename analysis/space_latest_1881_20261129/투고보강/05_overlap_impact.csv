@@ -1,0 +1,29 @@
+﻿model,domain,masked_event_cells,positive_relations,unknown_relations,lost_positive
+주분석,safety_mobility,0,110,9,0
+주분석,relationship_contact,0,176,8,0
+주분석,economic,0,57,0,0
+주분석,work_study,0,14,0,0
+주분석,care_parenting,0,7,0,0
+주분석,online,0,42,0,0
+주분석,sexual_autonomy,0,68,1,0
+확인 중복 제외,safety_mobility,1,109,10,1
+확인 중복 제외,relationship_contact,0,176,8,0
+확인 중복 제외,economic,0,57,0,0
+확인 중복 제외,work_study,0,14,0,0
+확인 중복 제외,care_parenting,0,7,0,0
+확인 중복 제외,online,0,42,0,0
+확인 중복 제외,sexual_autonomy,3,68,1,0
+단일 행동 명시 사례 포함 제외,safety_mobility,3,108,11,2
+단일 행동 명시 사례 포함 제외,relationship_contact,10,174,10,2
+단일 행동 명시 사례 포함 제외,economic,0,57,0,0
+단일 행동 명시 사례 포함 제외,work_study,0,14,0,0
+단일 행동 명시 사례 포함 제외,care_parenting,0,7,0,0
+단일 행동 명시 사례 포함 제외,online,0,42,0,0
+단일 행동 명시 사례 포함 제외,sexual_autonomy,40,67,2,1
+동일 기록 후보까지 제외,safety_mobility,47,77,42,33
+동일 기록 후보까지 제외,relationship_contact,482,108,76,68
+동일 기록 후보까지 제외,economic,30,51,6,6
+동일 기록 후보까지 제외,work_study,3,11,3,3
+동일 기록 후보까지 제외,care_parenting,2,7,0,0
+동일 기록 후보까지 제외,online,33,14,28,28
+동일 기록 후보까지 제외,sexual_autonomy,125,34,35,34
