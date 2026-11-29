@@ -1,0 +1,34 @@
+{
+  "records": 1881,
+  "documents": 360,
+  "main_records": 1348,
+  "main_relations": 350,
+  "cells": 13167,
+  "values": {
+    "0": 11245,
+    "1": 1513,
+    "9": 409
+  },
+  "issues": 412,
+  "issue_history": 117891,
+  "source_links": {
+    "기존판정_동일관계행위": 399,
+    "기존판정_동일최신행": 365,
+    "기존판정_동일행위영역": 132
+  },
+  "source_linked_rows": 212,
+  "models": {
+    "space_source_relations": 350,
+    "complete_space": 251,
+    "reg_complete_relations": 227,
+    "gee_relations": 316,
+    "gee_documents": 312,
+    "gee_domain_observations": 2112,
+    "gee_converged": true,
+    "gee_interaction_converged": true,
+    "hurdle_positive_n": 197,
+    "hurdle_count_max_fitted": 2.363581324523795,
+    "MCA_first_two_raw_share": 0.35262842824377383,
+    "class_ARI": 0.6166744866727658
+  }
+}

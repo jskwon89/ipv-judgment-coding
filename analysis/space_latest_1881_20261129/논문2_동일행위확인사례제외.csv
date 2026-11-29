@@ -1,0 +1,15 @@
+﻿사양,영역,관계수,확인,미상,제외표시셀수
+기본,care_parenting,350,6,6,0
+기본,economic,350,38,22,0
+기본,online,350,39,13,0
+기본,relationship_contact,350,166,23,0
+기본,safety_mobility,350,105,37,0
+기본,sexual_autonomy,350,66,3,0
+기본,work_study,350,13,9,0
+확인된근거중첩제외,care_parenting,350,6,6,0
+확인된근거중첩제외,economic,350,38,22,0
+확인된근거중첩제외,online,350,39,13,0
+확인된근거중첩제외,relationship_contact,350,166,23,0
+확인된근거중첩제외,safety_mobility,350,104,38,1
+확인된근거중첩제외,sexual_autonomy,350,66,3,0
+확인된근거중첩제외,work_study,350,13,9,0
