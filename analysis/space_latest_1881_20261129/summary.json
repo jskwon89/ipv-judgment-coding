@@ -1,14 +1,14 @@
 {
   "space_source_relations": 350,
-  "complete_space": 321,
-  "reg_complete_relations": 289,
+  "complete_space": 334,
+  "reg_complete_relations": 302,
   "gee_relations": 316,
   "gee_documents": 312,
-  "gee_domain_observations": 2183,
+  "gee_domain_observations": 2197,
   "gee_converged": true,
   "gee_interaction_converged": true,
-  "hurdle_positive_n": 248,
-  "hurdle_count_max_fitted": 2.4967708162799704,
-  "MCA_first_two_raw_share": 0.36344501143574387,
-  "class_ARI": 0.6169863518023682
+  "hurdle_positive_n": 258,
+  "hurdle_count_max_fitted": 2.5745929198219555,
+  "MCA_first_two_raw_share": 0.359111448303597,
+  "class_ARI": 0.6181402642310928
 }

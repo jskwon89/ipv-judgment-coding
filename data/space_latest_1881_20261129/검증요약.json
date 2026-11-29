@@ -20,5 +20,19 @@
     "기존기준_122셀재판정": 1
   },
   "source_linked_rows": 212,
-  "analysis_snapshot": "3377333"
+  "analysis_input_commit": "ca88bcd",
+  "models": {
+    "space_source_relations": 350,
+    "complete_space": 334,
+    "reg_complete_relations": 302,
+    "gee_relations": 316,
+    "gee_documents": 312,
+    "gee_domain_observations": 2197,
+    "gee_converged": true,
+    "gee_interaction_converged": true,
+    "hurdle_positive_n": 258,
+    "hurdle_count_max_fitted": 2.5745929198219555,
+    "MCA_first_two_raw_share": 0.359111448303597,
+    "class_ARI": 0.6181402642310928
+  }
 }
