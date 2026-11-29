@@ -1,0 +1,14 @@
+{
+  "space_source_relations": 229,
+  "complete_space": 181,
+  "reg_complete_relations": 175,
+  "gee_relations": 219,
+  "gee_documents": 215,
+  "gee_domain_observations": 1471,
+  "gee_converged": true,
+  "gee_interaction_converged": true,
+  "hurdle_positive_n": 158,
+  "hurdle_count_max_fitted": 2.9252193036371126,
+  "MCA_first_two_raw_share": 0.3729989943603518,
+  "class_ARI": 0.7586027639747251
+}

@@ -1,0 +1,15 @@
+﻿범위,영역,관계수,확인,미기재,판정불가
+전체,space_safety,229,66,146,17
+전체,space_relationship,229,144,72,13
+전체,space_economic,229,34,185,10
+전체,space_work,229,16,208,5
+전체,space_care,229,12,213,4
+전체,space_online,229,21,197,11
+전체,space_sexual,229,47,176,6
+실제제한,space_safety,229,43,167,19
+실제제한,space_relationship,229,20,187,22
+실제제한,space_economic,229,7,207,15
+실제제한,space_work,229,3,220,6
+실제제한,space_care,229,0,224,5
+실제제한,space_online,229,11,206,12
+실제제한,space_sexual,229,25,196,8

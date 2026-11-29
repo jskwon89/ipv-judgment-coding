@@ -1,0 +1,8 @@
+﻿document_id,archived_event_id,observation_id,domain,value,status,scope
+C051,C051:C001,REVIEW-C051-01,safety_mobility,1,위협·요구,장면
+C051,C051:C001,REVIEW-C051-02,safety_mobility,1,실제제한,장면
+C140,C140:C002,C140:C002:space_contact_phone,relationship_contact,1,실제제한,장면
+C140,C140:C002,C140:C002:space_contact_partner,relationship_contact,1,위협·요구,장면
+C142,C142:C001,C142:C001:lift,safety_mobility,1,실제제한,장면
+C142,C142:C001,C142:C001:pull,safety_mobility,1,제한시도,장면
+C083,C083:C004,REVIEW-C083-SEX-THREAT,sexual_autonomy,1,위협·요구,장면
