@@ -117478,23 +117478,16 @@ C043,,,C043:A-G:R10E006,relationship_active_event,해결_확인값확정,이번 
 ,,,,,,,C160:C001,C160:A-B,scope,,,,C160,relationship_contact,기존726,court_found
 ,,,,,,,C186:C010,C186:R01,scope,,,,C186,relationship_contact,기존726,court_found
 ,,,,,,,C186:C020,C186:R01,scope,,,,C186,relationship_contact,기존726,court_found
-,,,,,,,ADD289:A-C:R10E002,ADD289:A-C,value,,,,ADD289,relationship_contact,최신1881,법원 인정
-,,,,,,,ADD311:A-B:R10E001,ADD311:A-B,value,,,,ADD311,safety_mobility,최신1881,법원 인정
-,,,,,,,C123:A-B:R10E001,C123:A-B,value,,,,C123,relationship_contact,최신1881,법원 인정
 ,,,,,,,C160:A-B:R10E001,C160:A-B,value,,,,C160,safety_mobility,최신1881,법원 인정
-,,,,,,,ADD144:A-B:R10E001,ADD144:A-B,value,,,,ADD144,sexual_autonomy,최신1881,법원 인정
-,,,,,,,ADD155:A-B:R10E002,ADD155:A-B,value,,,,ADD155,safety_mobility,최신1881,법원 인정
 ,,,,,,,ADD261:A-B:R10E001,ADD261:A-B,value,,,,ADD261,safety_mobility,최신1881,법원 인정
 ,,,,,,,ADD283:A-B:R10E002,ADD283:A-B,value,,,,ADD283,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD359:A-B:R10E001,ADD359:A-B,value,,,,ADD359,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD368:A-B:R10E001,ADD368:A-B,value,,,,ADD368,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD367:A-B:R10E001,ADD367:A-B,value,,,,ADD367,relationship_contact,최신1881,법원 인정
-,,,,,,,ADD102:A-B:R10E002,ADD102:A-B,value,,,,ADD102,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD174:A-B:R10E006,ADD174:A-B,value,,,,ADD174,care_parenting,최신1881,공소·진술에만 기재
 ,,,,,,,C059:A-C:R10E001,C059:A-C,value,,,,C059,safety_mobility,최신1881,법원 인정
 ,,,,,,,C059:A-C:R10E001,C059:A-C,value,,,,C059,relationship_contact,최신1881,법원 인정
 ,,,,,,,C089:A-B:R10E002,C089:A-B,value,,,,C089,relationship_contact,최신1881,법원 인정
-,,,,,,,ADD068:A-B:R10E003,ADD068:A-B,value,,,,ADD068,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD132:A-B:R10E001,ADD132:A-B,value,,,,ADD132,safety_mobility,최신1881,법원 인정
 ,,,,,,,ADD132:A-B:R10E001,ADD132:A-B,value,,,,ADD132,relationship_contact,최신1881,법원 인정
 ,,,,,,,C197:A-B:R10E002,C197:A-B,value,,,,C197,sexual_autonomy,최신1881,법원 인정
@@ -117515,9 +117508,6 @@ C043,,,C043:A-G:R10E006,relationship_active_event,해결_확인값확정,이번 
 ,,,,,,,ADD117:A-B:R10E009,ADD117:A-B,value,,,,ADD117,relationship_contact,최신1881,공소사실만
 ,,,,,,,ADD117:A-B:R10E011,ADD117:A-B,value,,,,ADD117,relationship_contact,최신1881,공소사실만
 ,,,,,,,ADD254:A-B:R10E002,ADD254:A-B,value,,,,ADD254,relationship_contact,최신1881,법원 인정
-,,,,,,,ADD254:A-B:R10E003,ADD254:A-B,value,,,,ADD254,relationship_contact,최신1881,법원 인정
-,,,,,,,ADD254:A-B:R10E005,ADD254:A-B,value,,,,ADD254,relationship_contact,최신1881,법원 인정
-,,,,,,,C140:A-B:R10E003,C140:A-B,value,,,,C140,relationship_contact,최신1881,법원 인정
 ,,,,,,,C196:A-G:R10E003,C196:A-G,value,,,,C196,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD198:A-B:R10E001,ADD198:A-B,value,,,,ADD198,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD198:A-B:R10E002,ADD198:A-B,value,,,,ADD198,relationship_contact,최신1881,법원 인정
@@ -117526,22 +117516,15 @@ C043,,,C043:A-G:R10E006,relationship_active_event,해결_확인값확정,이번 
 ,,,,,,,ADD342:A-B:R10E001,ADD342:A-B,value,,,,ADD342,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD342:A-B:R10E002,ADD342:A-B,value,,,,ADD342,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD349:A-C:R10E001,ADD349:A-C,value,,,,ADD349,safety_mobility,최신1881,법원 인정
-,,,,,,,ADD349:A-C:R10E002,ADD349:A-C,value,,,,ADD349,safety_mobility,최신1881,법원 인정
 ,,,,,,,ADD026:A-B:R10E001,ADD026:A-B,value,,,,ADD026,safety_mobility,최신1881,법원 인정
 ,,,,,,,ADD026:A-B:R10E001,ADD026:A-B,value,,,,ADD026,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD025:A-B:R10E003,ADD025:A-B,value,,,,ADD025,safety_mobility,최신1881,법원 인정
 ,,,,,,,ADD267:A-B:R10E017,ADD267:A-B,value,,,,ADD267,relationship_contact,최신1881,공소에만 기재
 ,,,,,,,ADD282:A-B:R10E001,ADD282:A-B,value,,,,ADD282,safety_mobility,최신1881,법원 인정
-,,,,,,,ADD282:A-B:R10E002,ADD282:A-B,value,,,,ADD282,safety_mobility,최신1881,법원 인정
 ,,,,,,,ADD338:A-B:R10E001,ADD338:A-B,value,,,,ADD338,safety_mobility,최신1881,법원 인정
 ,,,,,,,ADD131:A-B:R10E001,ADD131:A-B,value,,,,ADD131,safety_mobility,최신1881,법원 인정
 ,,,,,,,ADD131:A-B:R10E001,ADD131:A-B,value,,,,ADD131,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD143:A-D:R10E001,ADD143:A-D,value,,,,ADD143,safety_mobility,최신1881,법원 인정
-,,,,,,,C025:A-B:R10E004,C025:A-B,value,,,,C025,sexual_autonomy,최신1881,법원 인정
-,,,,,,,C156:A-B:R10E005,C156:A-B,value,,,,C156,relationship_contact,최신1881,법원 인정
-,,,,,,,C156:A-B:R10E006,C156:A-B,value,,,,C156,relationship_contact,최신1881,법원 인정
-,,,,,,,C156:A-B:R10E007,C156:A-B,value,,,,C156,relationship_contact,최신1881,법원 인정
-,,,,,,,C156:A-B:R10E008,C156:A-B,value,,,,C156,relationship_contact,최신1881,법원 인정
 ,,,,,,,C156:A-B:R10E009,C156:A-B,value,,,,C156,relationship_contact,최신1881,법원 인정
 ,,,,,,,C201:A-B:R10E007,C201:A-B,value,,,,C201,safety_mobility,최신1881,피고인 메시지
 ,,,,,,,ADD375:A-B:R10E001,ADD375:A-B,value,,,,ADD375,safety_mobility,최신1881,법원 인정
@@ -117551,15 +117534,8 @@ C043,,,C043:A-G:R10E006,relationship_active_event,해결_확인값확정,이번 
 ,,,,,,,ADD375:A-B:R10E005,ADD375:A-B,value,,,,ADD375,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD375:A-B:R10E006,ADD375:A-B,value,,,,ADD375,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD256:A-B:R10E001,ADD256:A-B,value,,,,ADD256,safety_mobility,최신1881,법원 인정
-,,,,,,,ADD258:B-C:R10E002,ADD258:B-C,value,,,,ADD258,relationship_contact,최신1881,법원 인정
-,,,,,,,ADD284:A-D:R10E001,ADD284:A-D,value,,,,ADD284,safety_mobility,최신1881,법원 인정
-,,,,,,,ADD253:A-B:R10E001,ADD253:A-B,value,,,,ADD253,safety_mobility,최신1881,법원 인정
-,,,,,,,ADD275:A-B:R10E001,ADD275:A-B,value,,,,ADD275,safety_mobility,최신1881,법원 인정
-,,,,,,,ADD277:A-B:R10E001,ADD277:A-B,value,,,,ADD277,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD313:A-B:R10E001,ADD313:A-B,value,,,,ADD313,relationship_contact,최신1881,제3자 발언
-,,,,,,,ADD313:A-B:R10E002,ADD313:A-B,value,,,,ADD313,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD362:A-E:R10E001,ADD362:A-E,value,,,,ADD362,relationship_contact,최신1881,법원 인정
-,,,,,,,ADD371:A-B:R10E001,ADD371:A-B,value,,,,ADD371,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD372:A-C:R10E001,ADD372:A-C,value,,,,ADD372,safety_mobility,최신1881,법원 인정
 ,,,,,,,ADD372:A-C:R10E002,ADD372:A-C,value,,,,ADD372,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD372:A-C:R10E003,ADD372:A-C,value,,,,ADD372,relationship_contact,최신1881,법원 인정
@@ -117578,33 +117554,21 @@ C043,,,C043:A-G:R10E006,relationship_active_event,해결_확인값확정,이번 
 ,,,,,,,ADD352:A-B:R10E003,ADD352:A-B,value,,,,ADD352,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD352:A-B:R10E004,ADD352:A-B,value,,,,ADD352,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD353:A-B:R10E001,ADD353:A-B,value,,,,ADD353,relationship_contact,최신1881,선행 사건 언급
-,,,,,,,ADD363:A-B:R10E001,ADD363:A-B,value,,,,ADD363,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD364:A-B:R10E001,ADD364:A-B,value,,,,ADD364,relationship_contact,최신1881,법원 인정
-,,,,,,,ADD364:A-B:R10E002,ADD364:A-B,value,,,,ADD364,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD280:A-B:R10E001,ADD280:A-B,value,,,,ADD280,safety_mobility,최신1881,법원 인정
 ,,,,,,,ADD280:A-B:R10E001,ADD280:A-B,value,,,,ADD280,relationship_contact,최신1881,법원 인정
-,,,,,,,ADD280:A-B:R10E004,ADD280:A-B,value,,,,ADD280,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD191:A-B:R10E001,ADD191:A-B,value,,,,ADD191,sexual_autonomy,최신1881,법원 인정
 ,,,,,,,ADD215:A-B:R10E001,ADD215:A-B,value,,,,ADD215,safety_mobility,최신1881,법원 인정
 ,,,,,,,ADD215:A-B:R10E002,ADD215:A-B,value,,,,ADD215,safety_mobility,최신1881,법원 인정
-,,,,,,,ADD167:A-B:R10E003,ADD167:A-B,value,,,,ADD167,relationship_contact,최신1881,법원 인정
 ,,,,,,,ADD001:A-VICTIM_SPOUSE:R10E003,ADD001:A-VICTIM_SPOUSE,value,,,,ADD001,safety_mobility,최신1881,법원 인정
 ,,,,,,,ADD373:A-B:R10E001,ADD373:A-B,value,,,,ADD373,relationship_contact,최신1881,선행 고소 언급
 ,,,,,,,ADD370:A-C:R10E010,ADD370:A-C,value,,,,ADD370,safety_mobility,최신1881,공소에만 기재
 ,,,,,,,ADD370:A-C:R10E011,ADD370:A-C,value,,,,ADD370,relationship_contact,최신1881,공소에만 기재
 ,,,,,,,C125:A-B:R10E001,C125:A-B,value,,,,C125,safety_mobility,최신1881,법원 인정
 ,,,,,,,C125:A-B:R10E001,C125:A-B,value,,,,C125,relationship_contact,최신1881,법원 인정
-,,,,,,,C125:A-B:R10E002,C125:A-B,value,,,,C125,relationship_contact,최신1881,법원 인정
-,,,,,,,C125:A-B:R10E003,C125:A-B,value,,,,C125,relationship_contact,최신1881,법원 인정
-,,,,,,,C125:A-B:R10E004,C125:A-B,value,,,,C125,relationship_contact,최신1881,법원 인정
-,,,,,,,C125:A-B:R10E005,C125:A-B,value,,,,C125,relationship_contact,최신1881,법원 인정
-,,,,,,,C034:A-B:R10E001,C034:A-B,value,,,,C034,care_parenting,최신1881,법원 인정
 ,,,,,,,C219:A-OOO:R10E004,C219:A-OOO,value,,,,C219,safety_mobility,최신1881,공소에만 기재
-,,,,,,,C219:A-OOO:R10E006,C219:A-OOO,value,,,,C219,relationship_contact,최신1881,법원 인정
 ,,,,,,,C219:A-OOO:R10E011,C219:A-OOO,value,,,,C219,relationship_contact,최신1881,공소에만 기재
-,,,,,,,C242:A-B:R10E019,C242:A-B,value,,,,C242,sexual_autonomy,최신1881,법원 인정
 ,,,,,,,C133:A-D:R10E025,C133:A-D,value,,,,C133,safety_mobility,최신1881,공소에만 기재
-,,,,,,,C164:A-B:R10E008,C164:A-B,value,,,,C164,safety_mobility,최신1881,법원 인정
 ,,,,,,,C018:A-B:R10E001,C018:A-B,value,,,,C018,relationship_contact,최신1881,법원 인정
 ,,,,,,,C018:A-B:R10E002,C018:A-B,value,,,,C018,relationship_contact,최신1881,법원 인정
 ,,,,,,,C018:A-B:R10E003,C018:A-B,value,,,,C018,relationship_contact,최신1881,법원 인정
@@ -117615,15 +117579,11 @@ C043,,,C043:A-G:R10E006,relationship_active_event,해결_확인값확정,이번 
 ,,,,,,,C012:D1:R10E005,C012:D1,value,,,,C012,relationship_contact,최신1881,공소에만 기재
 ,,,,,,,C012:D1:R10E006,C012:D1,value,,,,C012,relationship_contact,최신1881,공소에만 기재
 ,,,,,,,C012:D1:R10E007,C012:D1,value,,,,C012,relationship_contact,최신1881,공소에만 기재
-,,,,,,,C012:D1:R10E008,C012:D1,value,,,,C012,relationship_contact,최신1881,법원 인정
 ,,,,,,,C012:D1:R10E010,C012:D1,value,,,,C012,sexual_autonomy,최신1881,법원 인정
-,,,,,,,C012:D1:R10E011,C012:D1,value,,,,C012,work_study,최신1881,법원 인정
 ,,,,,,,C012:D1:R10E013,C012:D1,value,,,,C012,relationship_contact,최신1881,법원 인정
 ,,,,,,,C012:D1:R10E016,C012:D1,value,,,,C012,sexual_autonomy,최신1881,법원 인정
-,,,,,,,C199:A-B:R10E002,C199:A-B,value,,,,C199,care_parenting,최신1881,법원 인정
 ,,,,,,,C011:A-B:R10E010,C011:A-B,value,,,,C011,sexual_autonomy,최신1881,법원 인정
 ,,,,,,,C158:A-B:R10E001,C158:A-B,value,,,,C158,relationship_contact,최신1881,법원 인정
-,,,,,,,C158:A-B:R10E003,C158:A-B,value,,,,C158,relationship_contact,최신1881,법원 인정
 ,,,,,,,C050:A-B:R10E001,C050:A-B,value,,,,C050,sexual_autonomy,최신1881,법원 인정
 ,,,,,,,C050:A-B:R10E003,C050:A-B,value,,,,C050,relationship_contact,최신1881,공소에만 기재
 ,,,,,,,C050:A-B:R10E005,C050:A-B,value,,,,C050,relationship_contact,최신1881,법원 인정
