@@ -5,30 +5,31 @@
   "main_relations": 350,
   "cells": 13167,
   "values": {
-    "0": 11245,
-    "1": 1513,
-    "9": 409
+    "0": 11347,
+    "1": 1649,
+    "9": 171
   },
-  "issues": 412,
-  "issue_history": 117891,
+  "issues": 171,
+  "issue_history": 117650,
   "source_links": {
-    "기존판정_동일관계행위": 399,
-    "기존판정_동일최신행": 365,
-    "기존판정_동일행위영역": 132
+    "412쟁점_재판정": 20,
+    "기존판정_동일관계행위": 391,
+    "기존판정_동일최신행": 355,
+    "기존판정_동일행위영역": 130
   },
   "source_linked_rows": 212,
   "models": {
     "space_source_relations": 350,
-    "complete_space": 251,
-    "reg_complete_relations": 227,
+    "complete_space": 321,
+    "reg_complete_relations": 289,
     "gee_relations": 316,
     "gee_documents": 312,
-    "gee_domain_observations": 2112,
+    "gee_domain_observations": 2183,
     "gee_converged": true,
     "gee_interaction_converged": true,
-    "hurdle_positive_n": 197,
-    "hurdle_count_max_fitted": 2.363581324523795,
-    "MCA_first_two_raw_share": 0.35262842824377383,
-    "class_ARI": 0.6166744866727658
+    "hurdle_positive_n": 248,
+    "hurdle_count_max_fitted": 2.4967708162799704,
+    "MCA_first_two_raw_share": 0.36344501143574387,
+    "class_ARI": 0.6169863518023682
   }
 }
